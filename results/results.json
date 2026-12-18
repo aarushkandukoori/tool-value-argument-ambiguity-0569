@@ -1,0 +1,14 @@
+{
+  "n_tasks": 40,
+  "episodes_per_cell": 400,
+  "mean_plan_len": 2.025,
+  "tool_match_rate": 1.0,
+  "succ_m0_rho05": 0.81,
+  "succ_m4_rho05": 0.0125,
+  "succ_m4_rho07": 0.1025,
+  "succ_m4_rho09": 0.365,
+  "succ_m4_rho10": 0.77,
+  "argfail_m4_rho05": 0.9747,
+  "max_gap_sim_vs_analytic": 0.0422,
+  "renderer": "stdlib"
+}
